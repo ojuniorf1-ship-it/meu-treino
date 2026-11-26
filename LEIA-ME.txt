@@ -1,0 +1,8 @@
+MEU TREINO — instalação
+1. Teste index.html no computador. Dados locais dependem do navegador.
+2. Crie um repositório público no GitHub (não envie backups pessoais).
+3. Envie os arquivos desta pasta para a raiz do repositório.
+4. Settings > Pages > Deploy from a branch > main / root > Save.
+5. Abra o endereço HTTPS publicado no celular. Android Chrome: menu > Instalar app ou Adicionar à tela inicial. iPhone Safari: Compartilhar > Adicionar à Tela de Início.
+6. Após o primeiro acesso online, teste o modo avião. Faça backup JSON regularmente e guarde no Drive manualmente. CSV exporta sessões concluídas.
+Dados não sincronizam entre aparelhos ou endereços. Alarmes podem ser suspensos com tela bloqueada. Não há dados enviados ao servidor pelo aplicativo.
