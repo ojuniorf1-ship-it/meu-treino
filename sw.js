@@ -1,4 +1,4 @@
-const VERSION='1.7.7', CACHE='meu-treino-v'+VERSION;
+const VERSION='1.7.8', CACHE='meu-treino-v'+VERSION;
 const SHELL=['./','./index.html','./app.js','./app.js?v='+VERSION,'./alerta.mp3','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(SHELL.map(u=>new Request(new URL(u,self.registration.scope),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>k.startsWith('meu-treino-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
